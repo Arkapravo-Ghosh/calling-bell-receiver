@@ -15,7 +15,7 @@
   "devDependencies": {
     "@types/rpio": "^2.4.6",
     "dotenv": "^16.4.5",
-    "tsx": "^4.21.0"
+    "tsx": "^4.22.4"
   },
   "dependencies": {
     "fs": "^0.0.1-security",
